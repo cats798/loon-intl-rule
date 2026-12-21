@@ -1,0 +1,17 @@
+# Drop-through domains: hosts that fell to FINAL,emby in the local Loon profile
+# (observed via loon_rule_match trace, 2026-12-20 ~ 2026-12-21)
+# Format: TYPE,key (no policy — Loon assigns the policy from the subscription line)
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,netflix.com
+DOMAIN-SUFFIX,spotify.com
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,t.co
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,amazon.com
+DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,live.com
+DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-SUFFIX,facebook.com
