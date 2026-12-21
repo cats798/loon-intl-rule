@@ -2,6 +2,8 @@
 # (observed via loon_rule_match trace, 2026-12-20 ~ 2026-12-21)
 # Format: TYPE,key (no policy — Loon assigns the policy from the subscription line)
 DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,netflix.com
